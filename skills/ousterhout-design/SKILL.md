@@ -2,14 +2,12 @@
 name: ousterhout-design
 description: >-
   Use when designing or locking architecture before/during implementation —
-  fight complexity with deep modules (not the PR-review lens; that is
-  ousterhout-pr-review).
+  fight complexity with deep modules.
 ---
 # Ousterhout design (pure software design)
 
 Use **before and during** implementation and architecture lock — not as a full-diff PR review.
 
-For agent-written PR judgment in 10–15 minutes, use `ousterhout-pr-review` instead.
 
 ## Goal
 
@@ -33,7 +31,7 @@ Invest ~10–20% of effort in **strategic** design. Do not patch around a bad sh
 
 **Do not use when:**
 - You only need lint, formatting, or test greenness
-- You are doing a short PR judgment pass → `ousterhout-pr-review`
+- You only need a short PR judgment pass (this skill is for architecture lock, not diff review)
 - Treating TDD increments as the design (tests guide features; they do not replace abstraction)
 
 ## Before writing code
