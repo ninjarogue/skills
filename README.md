@@ -19,7 +19,6 @@ npx skills add ninjarogue/skills
 | Skill | Use when |
 | --- | --- |
 | `ousterhout-design` | Designing or locking architecture — deep modules, fight complexity |
-| `ousterhout-pr-review` | Short intent + shape + proof review of an agent-written PR |
 
 ## List without installing
 
