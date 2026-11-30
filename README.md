@@ -19,6 +19,7 @@ npx skills add ninjarogue/skills
 | Skill | Use when |
 | --- | --- |
 | `ousterhout-design` | Designing or locking architecture — deep modules, fight complexity |
+| `zhu-liang-decisions` | Making judgment calls with agents — gather context, persist a general rule with precedent, then apply it |
 
 ## List without installing
 
