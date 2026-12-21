@@ -18,6 +18,7 @@ npx skills add ninjarogue/skills
 
 | Skill | Use when |
 | --- | --- |
+| `dune-trust-pyramid` | Diagnosing bugs and preventing classes of regressions via API/type boundaries, static checks, and real runtime verification — without mocked unit tests |
 | `ousterhout-design` | Designing or locking architecture — deep modules, fight complexity |
 | `zhu-liang-decisions` | Making judgment calls with agents — gather context, persist a general rule with precedent, then apply it |
 
